@@ -533,7 +533,7 @@ const beckMovies = [
         number: 54,
         title: "Beck 54 - I skuggorna",
         year: 2026,
-        description: "När ett gäng misstänks för en dödsskjutning i en Stockholmsförort inleder Beck-gruppen en gränsöverskridande insats för att hitta gängets ledare.",
+        description: "När ett gäng misstänks för en dödsskjutning i en Stockholmsförort inleder Beck-gruppen en insats för att hitta gängets ledare.",
         imdbUrl: "https://imdb.com/title/tt39284948",
         tv4playUrl: "https://tv4play.se/program/b8164fcb65377305a30d/beck-i-skuggorna-54",
         runtime: "1h 27m",
