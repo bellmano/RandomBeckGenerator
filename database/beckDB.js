@@ -547,7 +547,7 @@ const beckMovies = [
         imdbUrl: "https://imdb.com/title/tt40440961",
         tv4playUrl: "https://tv4play.se/program/800dc6838c4456107911/beck-syndens-lon-55",
         runtime: "1h 29m",
-        imdbRating: "6.3"
+        imdbRating: "6.1"
     }
 ];
 
