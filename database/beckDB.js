@@ -447,7 +447,7 @@ const beckMovies = [
         imdbUrl: "https://imdb.com/title/tt16951950",
         tv4playUrl: "https://tv4play.se/program/d10f1a3dda8392237b8c/beck-58-minuter-45",
         runtime: "1h 28m",
-        imdbRating: "5.1"
+        imdbRating: "5.2"
     },
     {
         number: 46,
@@ -507,7 +507,7 @@ const beckMovies = [
         imdbUrl: "https://imdb.com/title/tt31170265",
         tv4playUrl: "https://tv4play.se/program/7e4f84f9836421086dc2/beck-vilhelm-51",
         runtime: "1h 29m",
-        imdbRating: "5.9"
+        imdbRating: "6.0"
     },
     {
         number: 52,
@@ -547,7 +547,7 @@ const beckMovies = [
         imdbUrl: "https://imdb.com/title/tt40440961",
         tv4playUrl: "https://tv4play.se/program/800dc6838c4456107911/beck-syndens-lon-55",
         runtime: "1h 29m",
-        imdbRating: "6.1"
+        imdbRating: "6.0"
     }
 ];
 
