@@ -1,8 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="movie camera emoji favicon">
-  <title>Movie Camera Emoji</title>
-  <!-- Transparent background; only the emoji glyph is drawn so the favicon remains crisp and has no colored dots behind it -->
-  <g font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, 'Segoe UI Symbol', sans-serif" font-size="44" text-anchor="middle">
-    <text x="32" y="44">🎥</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Filmkamera</title>
+  <circle fill="#202936" cx="14" cy="16" r="12"/>
+  <circle fill="#202936" cx="34" cy="16" r="12"/>
+  <circle fill="#cbd5e1" cx="14" cy="16" r="8"/>
+  <circle fill="#cbd5e1" cx="34" cy="16" r="8"/>
+  <circle fill="#202936" cx="14" cy="16" r="3"/>
+  <circle fill="#202936" cx="34" cy="16" r="3"/>
+  <path fill="#202936" d="M10 24H38Q44 24 44 30V36L58 28Q62 26 62 30V54Q62 58 58 56L44 48V50Q44 56 38 56H10Q4 56 4 50V30Q4 24 10 24Z"/>
+  <path fill="#64748b" d="M8 28H40V52H8Z"/>
+  <path fill="#cbd5e1" d="M44 40L58 33V51L44 44Z"/>
+  <circle fill="#ff635c" cx="16" cy="36" r="4"/>
 </svg>
